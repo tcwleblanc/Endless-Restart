@@ -9,6 +9,7 @@ A support dialog asks you to restart. It keeps asking. It remembers you.
 - To stop at any time: hold **X** for 3 seconds on a computer, or hold **two fingers** on the screen for 3 seconds on a phone.
 - At times it asks you to do things on your actual computer or phone, outside the browser. It never changes anything by itself, and it only sees what you choose to hand it. Nothing is ever sent anywhere.
 - Achievements are on the title screen. Locked ones stay completely hidden.
+- You can save it as an app: use "save as an app" on the title screen, your browser's Install option, or on iPhone/iPad, Share → Add to Home Screen. The app works offline.
 - Progress saves automatically in your browser. Use "copy save code" on the title screen to move a save to another browser or device.
 
 The whole game is one file, `index.html`, with no dependencies.
