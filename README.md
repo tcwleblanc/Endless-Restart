@@ -3,12 +3,12 @@
 A short psychological horror game played entirely in the browser.
 A support dialog asks you to restart. It keeps asking. It remembers you.
 
-**Play:** open `index.html` in Chrome, Edge or Firefox on a computer, with sound on.
+**Play:** open the page in Chrome, Edge, Firefox or Safari, on a computer or a phone, with sound on. It works on both, and some parts play differently depending on which one you use.
 
 - Contains flashing lights, screen shake and sudden sounds (a "reduce flashing" option is on the title screen).
-- Hold **X** for 3 seconds at any time to stop.
-- At times it asks you to do things on your actual computer, outside the browser. It never changes anything by itself, and it only sees files you choose to hand it.
+- To stop at any time: hold **X** for 3 seconds on a computer, or hold **two fingers** on the screen for 3 seconds on a phone.
+- At times it asks you to do things on your actual computer or phone, outside the browser. It never changes anything by itself, and it only sees what you choose to hand it. Nothing is ever sent anywhere.
 - Achievements are on the title screen. Locked ones stay completely hidden.
-- Progress saves automatically in your browser. Use "copy save code" on the title screen to move a save to another browser.
+- Progress saves automatically in your browser. Use "copy save code" on the title screen to move a save to another browser or device.
 
-The whole game is one file, `index.html`, with no build step and no dependencies.
+The whole game is one file, `index.html`, with no dependencies.
