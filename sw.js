@@ -1,8 +1,8 @@
 // Keeps a copy of the game so the installed app opens with no connection.
 // The page is always fetched fresh when online (so new versions arrive right away),
 // and the saved copy is only used when the network is unavailable.
-const CACHE = 'restart-v2';
-const CORE = ['./', './manifest.json', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png', './media/promo_1103.mp4'];
+const CACHE = 'restart-v3';
+const CORE = ['./', './manifest.json', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png', './media/promo_1103.mp4', './media/hand.woff2'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
