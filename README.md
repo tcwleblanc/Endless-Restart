@@ -1,4 +1,4 @@
-# Restart your computer
+# Endless Restart
 
 A short psychological horror game played entirely in the browser.
 A support dialog asks you to restart. It keeps asking. It remembers you.
